@@ -8394,7 +8394,7 @@
 	(segment
 		(start 150.705 94.175)
 		(end 149.205 92.675)
-		(width 0.2)
+		(width 0.6)
 		(layer "F.Cu")
 		(net "Net-(U2-CE)")
 		(uuid "439ab724-a9e3-471d-b136-e3428e5446af")
@@ -9194,7 +9194,7 @@
 	(segment
 		(start 151 95.825)
 		(end 149.675 95.825)
-		(width 0.2)
+		(width 0.6)
 		(layer "F.Cu")
 		(net "Net-(J1-VBUS-PadA9)")
 		(uuid "43950a20-ade1-42ce-91c4-c7c3d515084b")
@@ -9202,7 +9202,7 @@
 	(segment
 		(start 149.675 95.825)
 		(end 148.455 97.045)
-		(width 0.2)
+		(width 0.6)
 		(layer "F.Cu")
 		(net "Net-(J1-VBUS-PadA9)")
 		(uuid "5457c2d7-0843-4f7e-aec6-ca2984303ea3")
@@ -9210,7 +9210,7 @@
 	(segment
 		(start 145.985 97.045)
 		(end 148.455 97.045)
-		(width 0.2)
+		(width 0.6)
 		(layer "F.Cu")
 		(net "Net-(J1-VBUS-PadA9)")
 		(uuid "556856c6-bdc8-4db9-abec-355bb0d2528e")
@@ -9218,7 +9218,7 @@
 	(segment
 		(start 145.415 97.615)
 		(end 145.985 97.045)
-		(width 0.2)
+		(width 0.6)
 		(layer "F.Cu")
 		(net "Net-(J1-VBUS-PadA9)")
 		(uuid "95e7a200-bf0b-4b81-a30e-e73989a0d836")
@@ -9226,7 +9226,7 @@
 	(segment
 		(start 148.455 97.045)
 		(end 148.455 98.415)
-		(width 0.2)
+		(width 0.6)
 		(layer "F.Cu")
 		(net "Net-(J1-VBUS-PadA9)")
 		(uuid "9f69318d-dd26-469f-bcb5-72d2f7866e24")
@@ -9234,7 +9234,7 @@
 	(segment
 		(start 145.415 98.415)
 		(end 145.415 97.615)
-		(width 0.2)
+		(width 0.6)
 		(layer "F.Cu")
 		(net "Net-(J1-VBUS-PadA9)")
 		(uuid "f86fae1a-eedd-4c84-8209-10581e901ec9")
